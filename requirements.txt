@@ -1,0 +1,37 @@
+# Qwen3-TTS 依赖包
+# 使用方法: uv pip install --python venv/Scripts/python.exe -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+# 核心TTS库
+qwen-tts==0.1.1
+
+# 深度学习框架
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# 音频处理
+soundfile>=0.12.0
+librosa>=0.10.0
+pydub>=0.25.0
+
+# 模型下载和缓存
+modelscope>=1.30.0
+huggingface-hub>=0.20.0
+
+# 数据处理
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Web界面（可选）
+gradio>=4.0.0
+
+# 其他依赖
+transformers>=4.30.0
+accelerate>=0.20.0
+einops>=0.6.0
+safetensors>=0.4.0
+
+# 可选：性能优化
+# flash-attn  # 需要特殊编译环境，CPU不需要
+# onnxruntime  # 用于ONNX推理
+# openvino  # Intel CPU优化
